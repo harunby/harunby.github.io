@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakt · IBKC Freiburg</title>
+  <meta name="description" content="Kontaktieren Sie den IBKC Freiburg. Adresse, Öffnungszeiten und Kontaktformular.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <nav class="nav" id="main-nav">
+    <div class="container nav__inner">
+      <a href="index.html" class="nav__brand">
+        <img src="assets/images/ibkc-logo.png" alt="IBKC Logo" class="nav__logo">
+        <span class="nav__title">IBKC Freiburg</span>
+      </a>
+      <div class="nav__links" id="nav-links">
+        <a href="index.html" class="nav__link" data-i18n="nav.home">Startseite</a>
+        <a href="ueber-uns.html" class="nav__link" data-i18n="nav.about">Über uns</a>
+        <a href="gebetszeiten.html" class="nav__link" data-i18n="nav.prayer">Gebetszeiten</a>
+        <a href="mekteb.html" class="nav__link" data-i18n="nav.mekteb">Mekteb</a>
+        <a href="spenden.html" class="nav__link" data-i18n="nav.donate">Spenden</a>
+        <a href="kontakt.html" class="nav__link" data-i18n="nav.contact">Kontakt</a>
+        <button class="nav__lang" id="lang-toggle" aria-label="Sprache wechseln">BS</button>
+      </div>
+      <button class="nav__burger" id="nav-burger" aria-label="Menü öffnen" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <div class="container">
+      <h1 class="page-header__title" data-i18n="contact_page.title">Kontakt</h1>
+      <p class="page-header__breadcrumb"><a href="index.html" data-i18n="nav.home">Startseite</a> / <span data-i18n="contact_page.title">Kontakt</span></p>
+    </div>
+  </header>
+
+  <section class="section-pad">
+    <div class="container">
+      <div class="contact-grid">
+        <div>
+          <div class="contact-info__item">
+            <div class="contact-info__icon">📍</div>
+            <div>
+              <div class="contact-info__label" data-i18n="contact_page.address_label">Adresse</div>
+              <div class="contact-info__value">IBKC Freiburg<br>Industriestr. 24<br>79194 Gundelfingen</div>
+            </div>
+          </div>
+          <div class="contact-info__item">
+            <div class="contact-info__icon">✉️</div>
+            <div>
+              <div class="contact-info__label" data-i18n="contact_page.email_label">E-Mail</div>
+              <div class="contact-info__value"><a href="mailto:info@ibkc-freiburg.de" style="color:var(--clr-primary)">info@ibkc-freiburg.de</a></div>
+            </div>
+          </div>
+          <div class="contact-info__item">
+            <div class="contact-info__icon">📞</div>
+            <div>
+              <div class="contact-info__label" data-i18n="contact_page.phone_label">Telefon</div>
+              <div class="contact-info__value">[wird bekannt gegeben]</div>
+            </div>
+          </div>
+          <div class="contact-info__item">
+            <div class="contact-info__icon">🕐</div>
+            <div>
+              <div class="contact-info__label" data-i18n="contact_page.hours_label">Öffnungszeiten</div>
+              <div class="contact-info__value">Zu den Gebetszeiten geöffnet<br>Freitags ab 12:30 Uhr</div>
+            </div>
+          </div>
+
+          <div class="contact-form">
+            <h3 style="font-size:var(--fs-xl);color:var(--clr-navy);margin-bottom:1.25rem" data-i18n="contact_page.form_title">Schreiben Sie uns</h3>
+            <form id="contact-form" onsubmit="event.preventDefault();alert('Vielen Dank für Ihre Nachricht!');">
+              <div class="form-group">
+                <label for="form-name" data-i18n="contact_page.form_name">Name</label>
+                <input type="text" id="form-name" required>
+              </div>
+              <div class="form-group">
+                <label for="form-email" data-i18n="contact_page.form_email">E-Mail</label>
+                <input type="email" id="form-email" required>
+              </div>
+              <div class="form-group">
+                <label for="form-message" data-i18n="contact_page.form_message">Nachricht</label>
+                <textarea id="form-message" rows="5" required></textarea>
+              </div>
+              <button type="submit" class="btn btn--green" data-i18n="contact_page.form_send">Nachricht senden</button>
+            </form>
+          </div>
+        </div>
+
+        <div class="contact-map">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d42660.51!2d7.84!3d48.05!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47911b0fef5e5e5d%3A0x41ffd3c8d10afe0!2sGundelfingen%2C+Germany!5e0!3m2!1sde!2sde!4v1" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__brand" data-i18n="footer.brand">IBKC Freiburg</div>
+          <p class="footer__desc" data-i18n="footer.desc">Islamski Bošnjački Kulturni Centar Freiburg. Mitglied der IGBD.</p>
+        </div>
+        <div>
+          <div class="footer__heading" data-i18n="footer.links_title">Navigation</div>
+          <a href="index.html" class="footer__link" data-i18n="nav.home">Startseite</a>
+          <a href="ueber-uns.html" class="footer__link" data-i18n="nav.about">Über uns</a>
+          <a href="gebetszeiten.html" class="footer__link" data-i18n="nav.prayer">Gebetszeiten</a>
+          <a href="mekteb.html" class="footer__link" data-i18n="nav.mekteb">Mekteb</a>
+        </div>
+        <div>
+          <div class="footer__heading" data-i18n="footer.legal_title">Rechtliches</div>
+          <a href="impressum.html" class="footer__link" data-i18n="footer.impressum">Impressum</a>
+          <a href="datenschutz.html" class="footer__link" data-i18n="footer.datenschutz">Datenschutz</a>
+          <a href="https://igbd.org/de" target="_blank" rel="noopener" class="footer__link" data-i18n="footer.igbd_link">Mitglied der IGBD</a>
+        </div>
+        <div>
+          <div class="footer__heading" data-i18n="footer.contact_title">Kontakt</div>
+          <a href="spenden.html" class="footer__link" data-i18n="nav.donate">Spenden</a>
+          <a href="kontakt.html" class="footer__link" data-i18n="nav.contact">Kontakt</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span data-i18n="footer.copyright">© 2026 IBKC Freiburg. Alle Rechte vorbehalten.</span>
+        <span><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></span>
+      </div>
+    </div>
+  </footer>
+  <script src="js/i18n.js"></script>
+  <script src="js/prayer-times.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

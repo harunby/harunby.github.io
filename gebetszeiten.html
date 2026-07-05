@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gebetszeiten · IBKC Freiburg</title>
+  <meta name="description" content="Aktuelle Gebetszeiten (Vaktija) für Freiburg-Gundelfingen. Fajr, Dhuhr, Asr, Maghrib, Isha – täglich aktualisiert.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <nav class="nav" id="main-nav">
+    <div class="container nav__inner">
+      <a href="index.html" class="nav__brand">
+        <img src="assets/images/ibkc-logo.png" alt="IBKC Logo" class="nav__logo">
+        <span class="nav__title">IBKC Freiburg</span>
+      </a>
+      <div class="nav__links" id="nav-links">
+        <a href="index.html" class="nav__link" data-i18n="nav.home">Startseite</a>
+        <a href="ueber-uns.html" class="nav__link" data-i18n="nav.about">Über uns</a>
+        <a href="gebetszeiten.html" class="nav__link" data-i18n="nav.prayer">Gebetszeiten</a>
+        <a href="mekteb.html" class="nav__link" data-i18n="nav.mekteb">Mekteb</a>
+        <a href="spenden.html" class="nav__link" data-i18n="nav.donate">Spenden</a>
+        <a href="kontakt.html" class="nav__link" data-i18n="nav.contact">Kontakt</a>
+        <button class="nav__lang" id="lang-toggle" aria-label="Sprache wechseln">BS</button>
+      </div>
+      <button class="nav__burger" id="nav-burger" aria-label="Menü öffnen" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <div class="container">
+      <h1 class="page-header__title" data-i18n="prayer_page.title">Gebetszeiten</h1>
+      <p class="page-header__breadcrumb"><a href="index.html" data-i18n="nav.home">Startseite</a> / <span data-i18n="prayer_page.title">Gebetszeiten</span></p>
+    </div>
+  </header>
+
+  <section class="section-pad">
+    <div class="container">
+      <!-- Today's prayer times -->
+      <div class="prayer-widget" style="margin-bottom:3rem">
+        <div class="prayer-widget__header">
+          <h2 class="prayer-widget__title" data-i18n="prayer_widget.title">Heutige Gebetszeiten</h2>
+          <span class="prayer-widget__date" id="prayer-date"></span>
+        </div>
+        <div class="prayer-grid">
+          <div class="prayer-item">
+            <div class="prayer-item__name" data-i18n="prayer_widget.fajr">Fajr</div>
+            <div class="prayer-item__time loading" id="prayer-fajr">...</div>
+          </div>
+          <div class="prayer-item">
+            <div class="prayer-item__name" data-i18n="prayer_widget.sunrise">Sonnenaufg.</div>
+            <div class="prayer-item__time loading" id="prayer-sunrise">...</div>
+          </div>
+          <div class="prayer-item">
+            <div class="prayer-item__name" data-i18n="prayer_widget.dhuhr">Dhuhr</div>
+            <div class="prayer-item__time loading" id="prayer-dhuhr">...</div>
+          </div>
+          <div class="prayer-item">
+            <div class="prayer-item__name" data-i18n="prayer_widget.asr">Asr</div>
+            <div class="prayer-item__time loading" id="prayer-asr">...</div>
+          </div>
+          <div class="prayer-item">
+            <div class="prayer-item__name" data-i18n="prayer_widget.maghrib">Maghrib</div>
+            <div class="prayer-item__time loading" id="prayer-maghrib">...</div>
+          </div>
+          <div class="prayer-item">
+            <div class="prayer-item__name" data-i18n="prayer_widget.isha">Isha</div>
+            <div class="prayer-item__time loading" id="prayer-isha">...</div>
+          </div>
+        </div>
+      </div>
+
+      <p style="font-size:var(--fs-sm);color:var(--clr-text-light);margin-bottom:2rem" data-i18n="prayer_widget.calculated">Berechnet für Freiburg-Gundelfingen (48.05°N, 7.87°E) · Hanafi-Methode</p>
+
+      <!-- Monthly table -->
+      <div class="section-header">
+        <h2 class="section-header__title" data-i18n="prayer_page.monthly_title">Monatsübersicht</h2>
+        <div class="section-header__line"></div>
+      </div>
+
+      <div style="overflow-x:auto">
+        <table class="prayer-month">
+          <thead>
+            <tr>
+              <th data-i18n="prayer_page.day">Tag</th>
+              <th></th>
+              <th data-i18n="prayer_widget.fajr">Fajr</th>
+              <th data-i18n="prayer_widget.sunrise">Sonnenaufg.</th>
+              <th data-i18n="prayer_widget.dhuhr">Dhuhr</th>
+              <th data-i18n="prayer_widget.asr">Asr</th>
+              <th data-i18n="prayer_widget.maghrib">Maghrib</th>
+              <th data-i18n="prayer_widget.isha">Isha</th>
+            </tr>
+          </thead>
+          <tbody id="monthly-tbody">
+            <tr><td colspan="8" style="padding:2rem;color:var(--clr-text-light)">Wird geladen...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__brand" data-i18n="footer.brand">IBKC Freiburg</div>
+          <p class="footer__desc" data-i18n="footer.desc">Islamski Bošnjački Kulturni Centar Freiburg. Mitglied der IGBD.</p>
+        </div>
+        <div>
+          <div class="footer__heading" data-i18n="footer.links_title">Navigation</div>
+          <a href="index.html" class="footer__link" data-i18n="nav.home">Startseite</a>
+          <a href="ueber-uns.html" class="footer__link" data-i18n="nav.about">Über uns</a>
+          <a href="gebetszeiten.html" class="footer__link" data-i18n="nav.prayer">Gebetszeiten</a>
+          <a href="mekteb.html" class="footer__link" data-i18n="nav.mekteb">Mekteb</a>
+        </div>
+        <div>
+          <div class="footer__heading" data-i18n="footer.legal_title">Rechtliches</div>
+          <a href="impressum.html" class="footer__link" data-i18n="footer.impressum">Impressum</a>
+          <a href="datenschutz.html" class="footer__link" data-i18n="footer.datenschutz">Datenschutz</a>
+          <a href="https://igbd.org/de" target="_blank" rel="noopener" class="footer__link" data-i18n="footer.igbd_link">Mitglied der IGBD</a>
+        </div>
+        <div>
+          <div class="footer__heading" data-i18n="footer.contact_title">Kontakt</div>
+          <a href="spenden.html" class="footer__link" data-i18n="nav.donate">Spenden</a>
+          <a href="kontakt.html" class="footer__link" data-i18n="nav.contact">Kontakt</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span data-i18n="footer.copyright">© 2026 IBKC Freiburg. Alle Rechte vorbehalten.</span>
+        <span><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></span>
+      </div>
+    </div>
+  </footer>
+  <script src="js/i18n.js"></script>
+  <script src="js/prayer-times.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
